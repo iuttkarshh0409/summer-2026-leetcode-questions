@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2343-query-kth-smallest-trimmed-number](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/2343-query-kth-smallest-trimmed-number) |
 | [2488-count-subarrays-with-median-k](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/2488-count-subarrays-with-median-k) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/3286-find-a-safe-walk-through-a-grid) |
+| [3312-sorted-gcd-pair-queries](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Greedy
 |  |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/0692-top-k-frequent-words) |
 | [0912-sort-an-array](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/0912-sort-an-array) |
+| [3312-sorted-gcd-pair-queries](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/3312-sorted-gcd-pair-queries) |
 ## String
 |  |
 | ------- |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/2295-replace-elements-in-an-array) |
 | [2488-count-subarrays-with-median-k](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/2488-count-subarrays-with-median-k) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3312-sorted-gcd-pair-queries](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/3312-sorted-gcd-pair-queries) |
 ## Binary Search
 |  |
 | ------- |
@@ -261,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1631-path-with-minimum-effort](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/1631-path-with-minimum-effort) |
 | [2080-range-frequency-queries](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/2080-range-frequency-queries) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3312-sorted-gcd-pair-queries](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/3312-sorted-gcd-pair-queries) |
 ## Matrix
 |  |
 | ------- |
@@ -313,12 +317,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/1201-ugly-number-iii) |
 | [1478-allocate-mailboxes](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/1478-allocate-mailboxes) |
 | [2485-find-the-pivot-integer](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/2485-find-the-pivot-integer) |
+| [3312-sorted-gcd-pair-queries](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/3312-sorted-gcd-pair-queries) |
 ## Prefix Sum
 |  |
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/1004-max-consecutive-ones-iii) |
 | [2485-find-the-pivot-integer](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/2485-find-the-pivot-integer) |
 | [2488-count-subarrays-with-median-k](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/2488-count-subarrays-with-median-k) |
+| [3312-sorted-gcd-pair-queries](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/3312-sorted-gcd-pair-queries) |
 ## Two Pointers
 |  |
 | ------- |
@@ -618,11 +624,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/1201-ugly-number-iii) |
+| [3312-sorted-gcd-pair-queries](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/3312-sorted-gcd-pair-queries) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/1201-ugly-number-iii) |
+| [3312-sorted-gcd-pair-queries](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/3312-sorted-gcd-pair-queries) |
 ## Simulation
 |  |
 | ------- |
@@ -631,10 +639,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/1201-ugly-number-iii) |
+| [3312-sorted-gcd-pair-queries](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/3312-sorted-gcd-pair-queries) |
 ## Number Theory
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/1201-ugly-number-iii) |
+| [3312-sorted-gcd-pair-queries](https://github.com/iuttkarshh0409/summer-2026-leetcode-questions/tree/master/3312-sorted-gcd-pair-queries) |
 ## Least Common Multiple
 |  |
 | ------- |
